@@ -1,0 +1,22 @@
+# Dataset (exceeds GitHub's 100 MB file limit - download from Kaggle)
+Reviews.csv
+*.zip
+
+# Jupyter & Python
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+*$py.class
+myenv/
+venv/
+.venv/
+
+# Training outputs / checkpoints
+t5_reviews/
+*.h5
+*.keras
+*.pkl
+
+# OS files
+.DS_Store
+Thumbs.db
